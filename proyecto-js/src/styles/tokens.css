@@ -1,0 +1,113 @@
+/* Design System Tokens — Light mode default, 4-point rem scale, neutral-first parity */
+:root {
+  color-scheme: light;
+
+  /* Light theme defaults (90% neutral foundation) */
+  --bg-canvas: #f8fafc;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-surface-solid: #ffffff;
+  --bg-surface-elevated: rgba(241, 245, 249, 0.92);
+  --bg-input: #ffffff;
+  --bg-header: rgba(255, 255, 255, 0.88);
+  --bg-hover: rgba(15, 23, 42, 0.06);
+  --spotlight-glow: rgba(2, 132, 199, 0.1);
+
+  /* Liquid Gooey Ambient Palette */
+  --goo-1: rgba(14, 165, 233, 0.16);
+  --goo-2: rgba(99, 102, 241, 0.14);
+  --goo-3: rgba(20, 184, 166, 0.14);
+
+  /* Borders (WCAG 3:1+ for interactive controls) */
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.32);
+  --border-hover: rgba(2, 132, 199, 0.6);
+
+  /* Text (WCAG 2.1 AA >= 4.5:1) */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+
+  /* Brand & Semantic Accents (10% accent budget) */
+  --accent: #0284c7;
+  --accent-secondary: #4f46e5;
+  --accent-hover: #0369a1;
+  --accent-ink: #ffffff;
+  --accent-text: #0369a1;
+
+  --success-bg: #ecfdf5;
+  --success-text: #065f46;
+  --success-border: #a7f3d0;
+
+  --error-bg: #fff1f2;
+  --error-text: #9f1239;
+  --error-border: #fecdd3;
+
+  /* 4-Point Spacing Scale (1rem = 16px) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+
+  /* Constrained 5-Step Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-display: clamp(1.375rem, 3vw, 2.25rem);
+
+  /* Smooth Motion Curves */
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Explicit Dark Mode Override */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+
+  --bg-canvas: #070b14;
+  --bg-surface: rgba(15, 23, 42, 0.8);
+  --bg-surface-solid: #0f172a;
+  --bg-surface-elevated: rgba(30, 41, 59, 0.72);
+  --bg-input: rgba(11, 17, 32, 0.85);
+  --bg-header: rgba(9, 14, 26, 0.8);
+  --bg-hover: rgba(255, 255, 255, 0.08);
+  --spotlight-glow: rgba(56, 189, 248, 0.14);
+
+  --goo-1: rgba(56, 189, 248, 0.24);
+  --goo-2: rgba(129, 140, 248, 0.22);
+  --goo-3: rgba(45, 212, 191, 0.18);
+
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --border-hover: rgba(56, 189, 248, 0.55);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --accent: #38bdf8;
+  --accent-secondary: #818cf8;
+  --accent-hover: #7dd3fc;
+  --accent-ink: #062033;
+  --accent-text: #38bdf8;
+
+  --success-bg: rgba(16, 185, 129, 0.15);
+  --success-text: #6ee7b7;
+  --success-border: rgba(110, 231, 183, 0.35);
+
+  --error-bg: rgba(244, 63, 94, 0.15);
+  --error-text: #fda4af;
+  --error-border: rgba(253, 164, 175, 0.35);
+}
